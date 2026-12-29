@@ -1,23 +1,19 @@
 <!-- readme-templates:project -->
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-hero-dark.svg">
-  <img alt="Mayy-Convert-Project. A rocket launch drawn like a long-exposure photograph, its trail curving over water. First command: git clone https://github.com/renn-ary/Mayy-Convert-Project.git" src="./assets/liftoff-hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/block-party-hero-dark.svg">
+  <img alt="Mayy-Convert-Project. The name is built from bricks beside a blocky street concert, with a host on stage, an equaliser wall and a jumping crowd. 0 stars, 0 forks." src="./assets/block-party-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>Mayy-Convert-Project</b></p>
 
-```bash
-git clone https://github.com/renn-ary/Mayy-Convert-Project.git
-```
-
 ## Installation
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-plan-dark.svg">
-  <img alt="The flight plan for installing: Clone (Get the code)." src="./assets/liftoff-plan-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/block-party-install-dark.svg">
+  <img alt="The install steps as an obstacle course: Clone (Get the code)." src="./assets/block-party-install-light.svg" width="100%">
 </picture>
 </p>
 
@@ -35,7 +31,7 @@ cd Mayy-Convert-Project
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-orbit-dark.svg">
-  <img alt="Now go build something." src="./assets/liftoff-orbit-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/block-party-encore-dark.svg">
+  <img alt="The whole crowd waving goodbye. Badge unlocked: You stayed for the encore." src="./assets/block-party-encore-light.svg" width="100%">
 </picture>
 </p>
